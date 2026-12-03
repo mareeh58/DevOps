@@ -1,0 +1,1 @@
+I have completed and submitted Lab 08 (Labs/Lab08), including building custom Dockerfiles (CMD vs ENTRYPOINT and port 3000 web server), container networking (app-net and mongo-network), running MongoDB, mongo-express, and the Node.js app on host and Docker, along with the required screenshots and report.
